@@ -4,6 +4,9 @@ A web app that drafts answers to "Why this company?" for a job application.
 
 I built this for my own applications. You enter a company name, a job description, and a tone. The app researches the company, matches that research to my resume, LinkedIn, and projects, then writes 3 drafts I can compare and copy.
 
+<img width="1258" height="656" alt="image" src="https://github.com/user-attachments/assets/24f9138d-af35-4da7-af2f-5f747e55d70f" />
+
+
 ## How it works
 
 1. Research agents look up the company, the role, a few specific facts, and why-this-company answers that helped people get interviews.
