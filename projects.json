@@ -1,0 +1,98 @@
+{
+  "centsible": {
+    "name": "Centsible",
+    "repo": "https://github.com/DilashaShakya/Cents-Sensibility",
+    "stack": ["React", "TypeScript", "Java", "Spring Boot", "PostgreSQL"],
+    "summary": "A personal finance tracker that turns bank statements into spending breakdowns and savings plans, with Google OAuth, guest mode, and weekly spending charts."
+  },
+  "canvasflow": {
+    "name": "CanvasFlow",
+    "repo": "https://github.com/DilashaShakya/CanvasFlow",
+    "stack": ["Next.js", "TypeScript", "Express", "Socket.IO", "PostgreSQL", "Redis", "Zustand"],
+    "summary": "A real-time collaborative whiteboard with shared drawing, live cursors, JWT login, guest mode, and Redis Pub/Sub so boards stay in sync across servers."
+  },
+  "whynot": {
+    "name": "WhyNot",
+    "repo": "https://github.com/DilashaShakya/WhyNot",
+    "stack": ["React", "TypeScript", "Ruby on Rails", "PostgreSQL", "OpenAI API", "Docker"],
+    "summary": "An AI resume platform that compares a resume to a job description and gives recruiter-style feedback, skill-gap notes, and rewrite suggestions."
+  },
+  "peekaboo": {
+    "name": "PeekAboo",
+    "repo": "https://github.com/DilashaShakya/PeekAboo-AI",
+    "stack": ["Python", "OpenAI API", "Foursquare Places API", "Gradio", "Google Maps"],
+    "summary": "A local discovery agent that takes a natural-language request, searches nearby places, checks whether the results fit, and returns Google Maps links."
+  },
+  "deep-research": {
+    "name": "Deep Research",
+    "repo": "https://github.com/DilashaShakya/Deep-Research-Agent",
+    "stack": ["Python", "OpenAI Agents SDK", "Gradio", "Web Search"],
+    "summary": "A research app that plans web searches, reads the results, writes a report, and emails it to you."
+  },
+  "agent-playground": {
+    "name": "Agent Playground",
+    "repo": "https://github.com/DilashaShakya/agent-playground",
+    "stack": ["Python", "OpenAI Agents SDK", "Gradio"],
+    "summary": "A set of small AI agent apps covering one-agent tools, multi-agent handoffs, parallel agents, chat history, and structured output."
+  },
+  "attrition-predictor": {
+    "name": "Attrition Predictor",
+    "repo": "https://github.com/DilashaShakya/Attrition-Predictor-ML",
+    "stack": ["Python", "scikit-learn", "XGBoost", "FastAPI", "Next.js", "TypeScript"],
+    "summary": "An end-to-end ML project that predicts employee attrition, with a Random Forest model at 85.85% accuracy served through FastAPI and a Next.js dashboard."
+  },
+  "know-your-document": {
+    "name": "Know Your Document",
+    "repo": "https://github.com/DilashaShakya/Know-your-Document-RAG-application",
+    "stack": ["Python", "Streamlit", "Gemini API", "scikit-learn"],
+    "summary": "A RAG chatbot that answers questions from government documents and from PDFs, DOCX, or TXT files you upload."
+  },
+  "summarizer-buddy": {
+    "name": "SummarizerBuddy",
+    "repo": "https://github.com/DilashaShakya/SummarizerBuddy",
+    "stack": ["Next.js", "React", "Tailwind CSS", "Node.js", "Express", "OpenAI API"],
+    "summary": "An AI tool that summarizes pasted text at different lengths and reading levels, and answers questions about it using RAG."
+  },
+  "beacon": {
+    "name": "Beacon",
+    "repo": "https://github.com/DilashaShakya/MaverickTeam-2-CCSC-Hackathon-2025",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Radix UI"],
+    "summary": "An academic advising tool built at the CCSC Hackathon 2025, with course planning for students and conflict analysis for advisors."
+  },
+  "inventory-management": {
+    "name": "Inventory Management System",
+    "repo": "https://github.com/DilashaShakya/Inventory-Management-System",
+    "stack": ["Python", "Django", "HTML"],
+    "summary": "A full-stack inventory app for organizing records, tracking changes, and reviewing historical data in one place."
+  },
+  "off-the-map": {
+    "name": "Off the Map",
+    "repo": "https://github.com/DilashaShakya/Off-the-Map",
+    "stack": ["React", "Vite", "JavaScript", "Supabase"],
+    "summary": "A community app for sharing hidden-gem places, with posts, comments, upvotes, search, and a live site on GitHub Pages."
+  },
+  "saathiverse": {
+    "name": "SaathiVerse",
+    "repo": "https://github.com/DilashaShakya/SaathiVerse",
+    "stack": ["Next.js", "Node.js", "Express", "MongoDB"],
+    "summary": "A full-stack social app with login, posts, photo uploads, moods, and penguin reactions."
+  },
+  "portfolio": {
+    "name": "Portfolio",
+    "repo": "https://github.com/DilashaShakya/professional-portfolio",
+    "stack": ["Next.js", "TypeScript", "CSS Modules", "Motion"],
+    "summary": "My personal portfolio site, built with Next.js and deployed on Vercel, showing projects, experience, and work."
+  },
+  "digital-twin": {
+    "name": "Digital Twin",
+    "repo": "https://github.com/DilashaShakya/twin",
+    "stack": ["Python", "Gradio", "OpenAI"],
+    "summary": "An AI chatbot on my portfolio that answers questions about my career and background."
+  },
+  "memory-game": {
+    "name": "Memory Game",
+    "repo": "https://github.com/DilashaShakya/MemoryGame",
+    "stack": ["React", "JavaScript", "Tailwind CSS"],
+    "summary": "An emoji memory game where you flip and match shuffled card pairs before a 30-second timer runs out."
+  }
+}
